@@ -1,0 +1,16 @@
+crop_type,farming_method,avg_cost_ha
+Cotton,Inorganic,853.3231818181819
+Cotton,Mixed,916.6610952380953
+Cotton,Organic,1051.005640625
+Maize,Inorganic,767.4161333333334
+Maize,Mixed,804.5320930232557
+Maize,Organic,962.9387368421052
+Rice,Inorganic,777.1465333333333
+Rice,Mixed,874.8424444444445
+Rice,Organic,1024.747661764706
+Soybean,Inorganic,597.1704130434782
+Soybean,Mixed,662.3190625
+Soybean,Organic,783.01985
+Wheat,Inorganic,635.6923214285714
+Wheat,Mixed,709.4313125
+Wheat,Organic,871.040546875

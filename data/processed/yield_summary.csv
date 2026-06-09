@@ -1,0 +1,16 @@
+crop_type,farming_method,avg_yield_kg_ha
+Cotton,Inorganic,4010.1260606060605
+Cotton,Mixed,4051.7480952380956
+Cotton,Organic,3672.8734375
+Maize,Inorganic,4037.722
+Maize,Mixed,3752.6481395348837
+Maize,Organic,4199.156578947369
+Rice,Inorganic,3939.682
+Rice,Mixed,3681.5294444444444
+Rice,Organic,3971.4344117647056
+Soybean,Inorganic,4212.420869565217
+Soybean,Mixed,4422.5534375
+Soybean,Organic,4148.095
+Wheat,Inorganic,4182.924285714286
+Wheat,Mixed,3877.0865624999997
+Wheat,Organic,4185.9103125
